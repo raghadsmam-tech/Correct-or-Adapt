@@ -1,0 +1,15 @@
+{
+  "adjudication_sha256": null,
+  "aggregate_files": {
+    "meaning_preservation.csv": "dda5df8a5c780ebe00158e956c304713dd30f0b8db96e2ac72fb96f42e5070a4",
+    "meaning_preservation.tex": "f273b3557628110089ed7f73ddb9378ebd56c5c27ad88a172cd7a01f9740a8b7",
+    "meaning_preservation_summary.json": "18f4ea7fddc41a5ae2221e7c8c006be4e29542dd7838dbcb1d9e4b5f362f7ebd"
+  },
+  "disagreements": 0,
+  "evaluation_receipt_sha256": "3a3ea01a4df5b53e5366117cbf0992c339cdf9f6b910d7e5585723286e7e91f5",
+  "independent_judgments_sha256": "4309d7092b8038aefc8a75c31a04a5c38475f86e204a482322ebf71fbdac01aa",
+  "packet_manifest_sha256": "fc2ed6213a5785d59c66b9cb4d91eea45514d8f5c9ea10f92f949cf783591f94",
+  "private_resolved_sha256": "70316d1de2e22cbc7ff16de9c2244f6ee3c1aafda82734eb047a4d9bed1958b6",
+  "reviewed_pairs": 30,
+  "status": "PASSED"
+}

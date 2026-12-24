@@ -1,0 +1,4 @@
+condition,audited,preserved,meaning_changed,independent_agreement_num,independent_agreement_den,independent_agreement_pct,disagreements,changed_text_sample,stable_changed_sample
+original,10,10,0,10,10,100.0,0,5,5
+synthetic,10,10,0,10,10,100.0,0,9,9
+human_derived,10,10,0,10,10,100.0,0,9,9

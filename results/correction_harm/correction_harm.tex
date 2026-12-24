@@ -1,0 +1,15 @@
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{lcccc}
+\toprule
+Condition & Harm@Correct (\%) & Rescue@Wrong (\%) & $\Delta$ Accuracy (pp) & Changed Inputs (\%) \\
+\midrule
+Original & 0.34 $\pm$ 0.08 & 3.71 $\pm$ 0.72 & 0.00 $\pm$ 0.12 & 23.38 \\
+Synthetic & 2.18 $\pm$ 0.29 & 61.30 $\pm$ 1.52 & 13.01 $\pm$ 0.81 & 93.31 \\
+Human-derived & 1.98 $\pm$ 0.04 & 51.47 $\pm$ 1.88 & 8.26 $\pm$ 0.84 & 86.04 \\
+\bottomrule
+\end{tabular}
+\caption{Effects of spelling correction before intent classification. Prediction-based metrics compare matched Systems A and B (mean $\pm$ sample standard deviation over three seeds); $\Delta$ is B minus A. Changed inputs are counted once per condition. Dashes indicate undefined rates.}
+\label{tab:correction_harm}
+\end{table*}

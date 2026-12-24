@@ -1,0 +1,13 @@
+{
+  "status": "PASSED",
+  "prediction_count": 83160,
+  "prediction_files": 27,
+  "timing_files": 27,
+  "correction_manifest_sha256": "cdc36317a3328652a1e6ac1be908a2a29f481815734041f29ba54e51206d751e",
+  "gpu": "Tesla T4",
+  "batch_size": 1,
+  "warmup_per_system_seed_session": 10,
+  "message_ids_verified": true,
+  "labels_verified": true,
+  "input_hashes_verified": true
+}

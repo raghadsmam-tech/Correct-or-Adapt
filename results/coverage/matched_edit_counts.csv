@@ -1,0 +1,5 @@
+subset,n,proportion
+official_test,3080,1.0
+equal_edit_count,2872,0.9324675324675324
+equal_positive_edit_count,2848,0.9246753246753247
+equal_zero_edit_count,24,0.007792207792207792

@@ -1,0 +1,101 @@
+[
+  {
+    "system": "A",
+    "condition": "human_derived",
+    "n_seeds": 3,
+    "accuracy_mean": 0.8085497835497835,
+    "accuracy_std": 0.011508049595268296,
+    "macro_f1_mean": 0.8074358284848137,
+    "macro_f1_std": 0.012120748295209241,
+    "latency_mean_ms": 4.544382596428217,
+    "latency_std_ms": 0.05976784923193506
+  },
+  {
+    "system": "A",
+    "condition": "original",
+    "n_seeds": 3,
+    "accuracy_mean": 0.914935064935065,
+    "accuracy_std": 0.004055193505453471,
+    "macro_f1_mean": 0.9149567801550661,
+    "macro_f1_std": 0.004019161641399971,
+    "latency_mean_ms": 4.515117946211379,
+    "latency_std_ms": 0.0193737787208585
+  },
+  {
+    "system": "A",
+    "condition": "synthetic",
+    "n_seeds": 3,
+    "accuracy_mean": 0.7608225108225107,
+    "accuracy_std": 0.0045954272176541985,
+    "macro_f1_mean": 0.7630392255850218,
+    "macro_f1_std": 0.005008721596301333,
+    "latency_mean_ms": 4.557924717100615,
+    "latency_std_ms": 0.029052180041663333
+  },
+  {
+    "system": "B",
+    "condition": "human_derived",
+    "n_seeds": 3,
+    "accuracy_mean": 0.8911255411255411,
+    "accuracy_std": 0.004884538569868743,
+    "macro_f1_mean": 0.8912221921456543,
+    "macro_f1_std": 0.004925279082868128,
+    "latency_mean_ms": 585.2373714575723,
+    "latency_std_ms": 0.11757736860557208
+  },
+  {
+    "system": "B",
+    "condition": "original",
+    "n_seeds": 3,
+    "accuracy_mean": 0.9149350649350648,
+    "accuracy_std": 0.005102673261526584,
+    "macro_f1_mean": 0.9148952409119264,
+    "macro_f1_std": 0.005074557024937383,
+    "latency_mean_ms": 608.6907548530288,
+    "latency_std_ms": 0.06038877338081846
+  },
+  {
+    "system": "B",
+    "condition": "synthetic",
+    "n_seeds": 3,
+    "accuracy_mean": 0.890909090909091,
+    "accuracy_std": 0.0047827661891741416,
+    "macro_f1_mean": 0.8911347936712906,
+    "macro_f1_std": 0.004536030425291741,
+    "latency_mean_ms": 593.0514814055156,
+    "latency_std_ms": 0.034020542871157654
+  },
+  {
+    "system": "C",
+    "condition": "human_derived",
+    "n_seeds": 3,
+    "accuracy_mean": 0.8615800865800866,
+    "accuracy_std": 0.0053382521450815795,
+    "macro_f1_mean": 0.8611125655692647,
+    "macro_f1_std": 0.005434968593271934,
+    "latency_mean_ms": 4.560716503679509,
+    "latency_std_ms": 0.05372158156107224
+  },
+  {
+    "system": "C",
+    "condition": "original",
+    "n_seeds": 3,
+    "accuracy_mean": 0.9148268398268398,
+    "accuracy_std": 0.0004959497505363283,
+    "macro_f1_mean": 0.9148444119230188,
+    "macro_f1_std": 0.0005439417317173727,
+    "latency_mean_ms": 4.492428393292161,
+    "latency_std_ms": 0.05188042937220794
+  },
+  {
+    "system": "C",
+    "condition": "synthetic",
+    "n_seeds": 3,
+    "accuracy_mean": 0.848917748917749,
+    "accuracy_std": 0.002761331346790688,
+    "macro_f1_mean": 0.849473430030769,
+    "macro_f1_std": 0.003040406176591352,
+    "latency_mean_ms": 4.55525260021597,
+    "latency_std_ms": 0.04759253773404336
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "conditions": [
+    {
+      "audited": 10,
+      "changed_text_sample": 5,
+      "condition": "original",
+      "disagreements": 0,
+      "independent_agreement_den": 10,
+      "independent_agreement_num": 10,
+      "independent_agreement_pct": 100.0,
+      "meaning_changed": 0,
+      "preserved": 10,
+      "stable_changed_sample": 5
+    },
+    {
+      "audited": 10,
+      "changed_text_sample": 9,
+      "condition": "synthetic",
+      "disagreements": 0,
+      "independent_agreement_den": 10,
+      "independent_agreement_num": 10,
+      "independent_agreement_pct": 100.0,
+      "meaning_changed": 0,
+      "preserved": 10,
+      "stable_changed_sample": 9
+    },
+    {
+      "audited": 10,
+      "changed_text_sample": 9,
+      "condition": "human_derived",
+      "disagreements": 0,
+      "independent_agreement_den": 10,
+      "independent_agreement_num": 10,
+      "independent_agreement_pct": 100.0,
+      "meaning_changed": 0,
+      "preserved": 10,
+      "stable_changed_sample": 9
+    }
+  ],
+  "plan": {
+    "interpretation": "descriptive enriched sample only; not population estimate",
+    "n_per_condition": 10,
+    "sampling": "random without replacement within quota, then random remaining; fill any quota shortfall",
+    "seed": 206,
+    "stable_changed_quota": 5,
+    "stable_definition": "text changed and A/B predicted label identical in all three seeds"
+  }
+}
