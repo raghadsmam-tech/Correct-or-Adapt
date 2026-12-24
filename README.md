@@ -18,7 +18,7 @@ The official test partition contains 3,080 messages. Each of the original, synth
 
 ## Repository status
 
-**Private review candidate, 24 December 2026.** This archive contains output-cleared copies of five available notebooks and saved aggregate results. The original code cells have been retained. Non-heading Markdown, embedded images, execution outputs and notebook metadata were removed for this review copy.
+ This archive contains output-cleared copies of six available notebooks and saved aggregate results. The original code cells have been retained. Non-heading Markdown, embedded images, execution outputs and notebook metadata were removed for this review copy.
 
 The notebooks were developed in Google Colab and use the authors' original Drive paths and staged runtime state. Some cells have execution flags enabled in the source. Do not use Run All on the review copies. Inspect paths, access gates and dependencies before executing any cell. Use an isolated output location for reproduction and preserve the frozen study artifacts.
 
